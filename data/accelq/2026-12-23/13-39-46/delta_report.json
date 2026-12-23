@@ -1,0 +1,195 @@
+{
+  "competitor": "accelq",
+  "run_date": "2026-12-23",
+  "previous_run_dir": "data/accelq/2026-12-21/15-46-07",
+  "changes_detected": true,
+  "changed_pages": [
+    {
+      "url": "https://www.accelq.com/resources/",
+      "source_type": "competitor",
+      "prev_length": 13862,
+      "curr_length": 13859,
+      "length_delta": -3,
+      "change_pct": 0.0,
+      "added_lines": [
+        "ACCELQ Wins Deloitte Fast 500",
+        "ACCELQ Ranked Amongst the Fastest-Growing Companies in North America on the 2022 Deloitte Technology Fast 500™. ACCELQ grew 711 % during this period."
+      ],
+      "removed_lines": [
+        "ACCELQ Recognized as a Leader in G2 Fall 2026 Reports",
+        "ACCELQ earns Leader & Momentum Leader honors in G2 Fall 2026 reports for AI software testing, automation testing, DevOps & more."
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/company/accelq/",
+      "source_type": "social_media",
+      "prev_length": 17224,
+      "curr_length": 17105,
+      "length_delta": -119,
+      "change_pct": 0.7,
+      "added_lines": [
+        "22,344 followers",
+        "22,344 followers",
+        "Report this post",
+        "AI agents can give the right answers and still get business processes wrong. So, how do you test what they actually do?",
+        "Oracle Fusion AI Agent Studio evaluates agent responses, but validating business outcomes, user permissions, integrations, and end-to-end workflows requires more.",
+        "Discover how ACCELQ helps bridge this gap with end-to-end testing for Oracle Fusion AI agents.",
+        "📖 Read the blog here:",
+        "https://lnkd.in/dkr4vBCa",
+        "#ACCELQ",
+        "#OracleFusion",
+        "#AutonomousTesting",
+        "#AgenticAI",
+        "13",
+        "Like",
+        "Comment",
+        "Share",
+        "ACCELQ",
+        "22,344 followers",
+        "1d",
+        "Report this post",
+        "✨ Happy Holidays from all of us at ACCELQ! 🎄",
+        "As the year comes to a close, we’re celebrating the people, partnerships, and possibilities that made it memorable.",
+        "Here's to a season filled with joy, meaningful moments, and well-deserved breaks — and to a new year of innovation, collaboration, and exciting possibilities.",
+        "#HappyHolidays",
+        "#ACCELQ",
+        "#QualityEngineering",
+        "#QACommunity",
+        "…more",
+        "Play Video",
+        "Video Player is loading.",
+        "Loaded",
+        ":",
+        "100.00%",
+        "0:00",
+        "Play",
+        "Back to start",
+        "Stream Type",
+        "LIVE",
+        "Current Time",
+        "0:00"
+      ],
+      "removed_lines": [
+        "22,332 followers",
+        "22,332 followers",
+        "2",
+        "Like",
+        "Comment",
+        "Share",
+        "ACCELQ",
+        "22,332 followers",
+        "3d",
+        "292",
+        "22,332 followers",
+        "4d",
+        "22,332 followers",
+        "5d",
+        "22,332 followers",
+        "6d",
+        "22,332 followers",
+        "22,332 followers",
+        "3.07%",
+        "22,332 followers",
+        "1w",
+        "22,332 followers",
+        "1w",
+        "22,332 followers",
+        "22,332 followers",
+        "33.64%",
+        "22,332 followers",
+        "2.29%",
+        "22,332 followers",
+        "22,332 followers",
+        "2w",
+        "22,332 followers",
+        "2w",
+        "22,332 followers",
+        "22,332 followers",
+        "22,332 followers",
+        "Like",
+        "Comment",
+        "Share",
+        "ACCELQ"
+      ]
+    },
+    {
+      "url": "https://www.accelq.com/blog/",
+      "source_type": "social_media",
+      "prev_length": 2547,
+      "curr_length": 2507,
+      "length_delta": -40,
+      "change_pct": 1.6,
+      "added_lines": [
+        "AI",
+        "Agentic AI Architecture: Framework, Components & Practices",
+        "Geosley Andrades",
+        "19 March 2026",
+        "Enterprise Testing",
+        "ACCELQ Product Overview – From Automation to Autonomous Quality Engineering",
+        "Test Automation",
+        "What Is Chatbot Testing?"
+      ],
+      "removed_lines": [
+        "Test Automation",
+        "What Is MCP Testing? A Practical Guide to Model Context Protocol",
+        "Nishan Joseph",
+        "4 September 2026",
+        "AI",
+        "Agentic AI Architecture: Framework, Components & Practices",
+        "Enterprise Testing",
+        "ACCELQ Product Overview – From Automation to Autonomous Quality Engineering"
+      ]
+    },
+    {
+      "url": "https://x.com/ACCELQ?lang=en",
+      "source_type": "social_media",
+      "prev_length": 305,
+      "curr_length": 305,
+      "length_delta": 0,
+      "change_pct": 0.0,
+      "added_lines": [
+        "a6e9d8323e39da26"
+      ],
+      "removed_lines": [
+        "a6da161b19c098e4"
+      ]
+    },
+    {
+      "url": "https://www.forrester.com/allSearch?query=AccelQ&publishedSinceInDays=30",
+      "source_type": "analyst",
+      "prev_length": 5499,
+      "curr_length": 5499,
+      "length_delta": 0,
+      "change_pct": 0.0,
+      "added_lines": [
+        "181 results"
+      ],
+      "removed_lines": [
+        "166 results"
+      ]
+    },
+    {
+      "url": "https://www.peerspot.com/products/accelq-reviews#reviews-container",
+      "source_type": "review",
+      "prev_length": 14425,
+      "curr_length": 14420,
+      "length_delta": -5,
+      "change_pct": 0.0,
+      "added_lines": [
+        "928,907 peers",
+        "111",
+        "299",
+        "Perfecto"
+      ],
+      "removed_lines": [
+        "928,520 peers",
+        "110",
+        "298",
+        "Eggplant Test"
+      ]
+    }
+  ],
+  "new_pages": [],
+  "removed_pages": [],
+  "unchanged_count": 6
+}
