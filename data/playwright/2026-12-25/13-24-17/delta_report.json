@@ -1,0 +1,149 @@
+{
+  "competitor": "playwright",
+  "run_date": "2026-12-25",
+  "previous_run_dir": "data/playwright/2026-12-23/13-40-07",
+  "changes_detected": true,
+  "changed_pages": [
+    {
+      "url": "https://github.com/microsoft/playwright/releases",
+      "source_type": "competitor",
+      "prev_length": 37906,
+      "curr_length": 37906,
+      "length_delta": 0,
+      "change_pct": 0.0,
+      "added_lines": [
+        "vtrubesset, Klaster1, lin72h, sopansagorkar, binbjz, DetachHead, ValorHeart, janigaurav, hquiles, nozomiishii, and 4 more reacted with heart emoji"
+      ],
+      "removed_lines": [
+        "vtrubesset, Klaster1, lin72h, sopansagorkar, binbjz, DetachHead, ValorHeart, bitwisebro, hquiles, nozomiishii, and 4 more reacted with heart emoji"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/company/microsoft/",
+      "source_type": "social_media",
+      "prev_length": 28669,
+      "curr_length": 28673,
+      "length_delta": 4,
+      "change_pct": 0.0,
+      "added_lines": [
+        "29,794,089 followers",
+        "View all 229,070 employees",
+        "5d",
+        "11,725",
+        "1,266 Comments",
+        "1w",
+        "7,149",
+        "506 Comments",
+        "Like",
+        "Comment",
+        "Share",
+        "Microsoft",
+        "29,794,089 followers",
+        "1w",
+        "516",
+        "66 Comments",
+        "614,682 followers",
+        "330",
+        "52 Comments",
+        "11,776",
+        "103,032 followers",
+        "106",
+        "2,162",
+        "457 Comments",
+        "3w",
+        "280",
+        "912,627 followers",
+        "3w",
+        "3w",
+        "4,728",
+        "29,794,089 followers",
+        "1.30%",
+        "29,794,089 followers",
+        "10.76%",
+        "29,794,089 followers",
+        "29,794,089 followers",
+        "10.06%",
+        "29,794,089 followers",
+        "5.91%",
+        "29,794,089 followers"
+      ],
+      "removed_lines": [
+        "29,784,106 followers",
+        "View all 229,062 employees",
+        "3d",
+        "11,612",
+        "1,237 Comments",
+        "5d",
+        "7,108",
+        "502 Comments",
+        "Like",
+        "Comment",
+        "Share",
+        "Microsoft",
+        "29,784,106 followers",
+        "6d",
+        "504",
+        "61 Comments",
+        "614,347 followers",
+        "325",
+        "50 Comments",
+        "11,766",
+        "102,959 followers",
+        "103",
+        "2,160",
+        "459 Comments",
+        "2w",
+        "278",
+        "908,353 followers",
+        "2w",
+        "2w",
+        "4,693",
+        "29,784,108 followers",
+        "3.09%",
+        "29,784,108 followers",
+        "5.06%",
+        "29,784,108 followers",
+        "29,784,108 followers",
+        "7.83%",
+        "29,784,108 followers",
+        "5.13%",
+        "29,784,108 followers"
+      ]
+    },
+    {
+      "url": "https://x.com/playwrightweb?lang=en",
+      "source_type": "social_media",
+      "prev_length": 2240,
+      "curr_length": 2239,
+      "length_delta": -1,
+      "change_pct": 0.0,
+      "added_lines": [
+        "9",
+        "112",
+        "7.5K"
+      ],
+      "removed_lines": [
+        "10",
+        "113",
+        "7.4K"
+      ]
+    },
+    {
+      "url": "https://www.trustradius.com/products/playwright/reviews",
+      "source_type": "review",
+      "prev_length": 333,
+      "curr_length": 333,
+      "length_delta": 0,
+      "change_pct": 0.0,
+      "added_lines": [
+        "a6fa3c7978173000"
+      ],
+      "removed_lines": [
+        "a6e9d91e8b3023a3"
+      ]
+    }
+  ],
+  "new_pages": [],
+  "removed_pages": [],
+  "unchanged_count": 8
+}
